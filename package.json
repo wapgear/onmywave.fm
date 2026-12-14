@@ -23,20 +23,20 @@
     "package:linux": "pnpm run build && electron-builder --linux --x64 --publish never"
   },
   "dependencies": {
-    "@fontsource/inter": "^5.3.0",
-    "@fontsource/manrope": "^5.3.0",
+    "@fontsource/inter": "^5.3.1",
+    "@fontsource/manrope": "^5.3.2",
     "@mozilla/readability": "^0.6.0",
-    "@tanstack/ai": "1.2.0",
-    "@tanstack/ai-openai": "^1.1.1",
-    "@tanstack/react-query": "5.107.1",
-    "@tanstack/react-virtual": "^3.14.26",
+    "@tanstack/ai": "1.13.1",
+    "@tanstack/ai-openai": "^1.3.0",
+    "@tanstack/react-query": "5.108.7",
+    "@tanstack/react-virtual": "^3.14.34",
     "electron-updater": "^6.8.11",
-    "fast-xml-parser": "^5.12.0",
+    "fast-xml-parser": "^5.12.1",
     "iconoir-react": "7.12.2",
     "linkedom": "^0.18.15",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "ws": "^8.22.1",
+    "ws": "^8.23.2",
     "zod": "^4.6.7"
   },
   "devDependencies": {
