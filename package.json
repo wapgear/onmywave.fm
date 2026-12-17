@@ -57,7 +57,7 @@
     "oxlint-tsgolint": "7.0.2005",
     "rolldown": "~1.2.16",
     "typescript": "^7.0.2",
-    "vite": "8.3.5"
+    "vite": "8.3.7"
   },
   "build": {
     "appId": "fm.onmywave.light",
